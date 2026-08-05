@@ -1,208 +1,142 @@
-\# 📱 ESP32 Web-Controlled Robot
+# 📱 ESP32 Web-Controlled Robot
 
+A Wi-Fi controlled mobile robot developed using the ESP32 microcontroller. The ESP32 creates its own Wi-Fi access point and hosts a responsive web interface, allowing users to control the robot directly from a mobile phone browser.
 
+---
 
-\## 📖 Overview
+## ✨ Features
 
+- Wi-Fi Based Robot Control
+- Responsive Web Interface
+- Forward, Backward, Left and Right Movement
+- Adjustable Motor Speed
+- Live Five-Channel IR Sensor Monitoring
+- ESP32 Access Point Mode
+- Real-Time Motor Control
 
+---
 
-This project demonstrates a Wi-Fi controlled robot built using an ESP32 microcontroller. The ESP32 creates its own Wi-Fi access point and hosts a responsive web interface for controlling the robot directly from a mobile phone browser.
+## 🛠 Hardware Components
 
+- ESP32 Development Board
+- L298N Motor Driver
+- 2 × DC Geared Motors
+- Robot Chassis
+- 2 × 18650 Li-ion Batteries
+- IR Sensors
+- Power Switch
+- Jumper Wires
 
+---
 
-\---
+## 💻 Software Used
 
+- Arduino IDE
+- C++
+- HTML
+- CSS
+- JavaScript
+- Cirkit Designer
 
+---
 
-\## ✨ Features
+## 🌐 Web Interface
 
+After powering the robot:
 
+1. Connect your mobile phone to the ESP32 Wi-Fi network.
+2. Open your browser.
+3. Visit:
 
-\- Wi-Fi Based Robot Control
-
-\- Responsive Web Interface
-
-\- Forward / Backward / Left / Right Controls
-
-\- Adjustable Speed Slider
-
-\- Live 5-Channel IR Telemetry
-
-\- ESP32 Access Point Mode
-
-\- Real-Time Motor Control
-
-
-
-\---
-
-
-
-\## 🌐 Web Interface
-
-
-
-The robot can be controlled by opening:
-
-
-
-```
-
+```text
 http://192.168.4.1
-
 ```
 
+You can then:
 
+- Move Forward
+- Move Backward
+- Turn Left
+- Turn Right
+- Adjust Speed
+- View Live IR Sensor Status
 
-after connecting to the ESP32 Wi-Fi network.
+---
 
+## 📷 Project Images
 
+The **images** folder contains:
 
-\---
+- Robot photographs
+- Web Interface Screenshot
 
+---
 
+## 🔌 Circuit Diagram
 
-\## 🛠 Components
+The complete circuit diagram is available in the **circuit** folder.
 
+---
 
+## 📂 Folder Structure
 
-\- ESP32 Development Board
-
-\- L298N Motor Driver
-
-\- 2 × DC Motors
-
-\- 2 × 18650 Batteries
-
-\- IR Sensors
-
-\- Power Switch
-
-
-
-\---
-
-
-
-\## 📷 Images
-
-
-
-\- Robot Photo
-
-\- Web Interface Screenshot
-
-\- Circuit Diagram
-
-
-
-\---
-
-
-
-\## ⚡ Circuit Diagram
-
-
-
-The wiring diagram is available inside the `circuit` folder.
-
-
-
-\---
-
-
-
-\## 📁 Folder Structure
-
-
-
-```
-
+```text
 ESP32-Web-Controlled-Robot/
-
 │
-
 ├── code/
-
+│   └── web_control_robot.ino
+│
 ├── circuit/
-
+│   └── web_control_circuit.png
+│
 ├── images/
-
+│   ├── robot_top_view.png
+│   └── web_interface.png
+│
 └── README.md
-
 ```
 
+---
 
+## 🚀 Getting Started
 
-\---
+1. Install Arduino IDE.
+2. Install the ESP32 Board Package.
+3. Open the project.
+4. Select the ESP32 board and COM port.
+5. Upload the code.
+6. Connect to the ESP32 Wi-Fi network.
+7. Open **http://192.168.4.1** in your browser.
+8. Control the robot using the web interface.
 
+---
 
+## 📚 Learning Outcomes
 
-\## ▶️ Getting Started
+- ESP32 Wi-Fi Programming
+- Embedded Web Server Development
+- HTML/CSS/JavaScript Integration
+- Real-Time Robot Control
+- Motor Driver Interfacing
+- Responsive Web UI Design
 
+---
 
+## 🔮 Future Improvements
 
-1\. Install Arduino IDE.
+- Camera Streaming
+- Mobile Application
+- Voice Commands
+- Obstacle Detection
+- Cloud Connectivity
+- IoT Dashboard Integration
 
-2\. Install ESP32 Board Package.
+---
 
-3\. Upload the code.
+## 👨‍💻 Author
 
-4\. Connect your mobile phone to the ESP32 Wi-Fi network.
+**Kavinesh M**
 
-5\. Open:
+B.E. Computer Science and Engineering
 
-
-
-```
-
-http://192.168.4.1
-
-```
-
-
-
-6\. Control the robot using the web interface.
-
-
-
-\---
-
-
-
-\## 💻 Technologies Used
-
-
-
-\- ESP32
-
-\- Arduino IDE
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-\- C++
-
-
-
-\---
-
-
-
-\## 🔮 Future Enhancements
-
-
-
-\- Live Camera Streaming
-
-\- Voice Commands
-
-\- Obstacle Detection
-
-\- Mobile Application
-
-\- Cloud Connectivity
-
+Sri Eshwar College of Engineering
