@@ -1,172 +1,111 @@
-\# 🚗 ESP32 Line Follower Robot
+# 🚗 ESP32 Line Follower Robot
 
+An autonomous mobile robot built using the ESP32 microcontroller that follows a black line using a five-channel IR sensor array. The robot continuously detects the line and adjusts the motor speed and direction for smooth navigation.
 
+---
 
-\## 📖 Overview
+## ✨ Features
 
+- Five IR Sensor Line Detection
+- Autonomous Line Following
+- Differential Motor Control
+- Adjustable Motor Speed
+- Battery Powered
+- Compact Robot Design
 
+---
 
-This project implements an autonomous line follower robot using an ESP32 microcontroller and five IR sensors. The robot continuously detects a black line and adjusts the motor speed and direction to stay on the path.
+## 🛠 Hardware Components
 
+- ESP32 Development Board
+- L298N Motor Driver
+- 5 × IR Sensors
+- 2 × DC Geared Motors
+- Robot Chassis
+- 2 × 18650 Li-ion Batteries
+- Power Switch
+- Jumper Wires
 
+---
 
-\---
+## 💻 Software Used
 
+- Arduino IDE
+- C++
+- Cirkit Designer
 
+---
 
-\## ✨ Features
+## 📷 Project Images
 
+The **images** folder contains photographs of the completed robot.
 
+---
 
-\- Five IR Sensor Array
+## 🔌 Circuit Diagram
 
-\- Autonomous Line Tracking
+The complete circuit diagram is available in the **circuit** folder.
 
-\- Differential Motor Control
+---
 
-\- Adjustable Speed
+## 📂 Folder Structure
 
-\- LED Status Indicators
-
-\- Battery Powered
-
-
-
-\---
-
-
-
-\## 🛠 Components
-
-
-
-\- ESP32 Development Board
-
-\- L298N Motor Driver
-
-\- 5 × IR Sensors
-
-\- 2 × DC Geared Motors
-
-\- 2 × 18650 Batteries
-
-\- Power Switch
-
-\- Robot Chassis
-
-
-
-\---
-
-
-
-\## 📷 Images
-
-
-
-\- Robot Top View
-
-\- Sensor View
-
-\- Circuit Diagram
-
-
-
-\---
-
-
-
-\## ⚡ Circuit Diagram
-
-
-
-The complete wiring diagram is available in the `circuit` folder.
-
-
-
-\---
-
-
-
-\## 📁 Folder Structure
-
-
-
-```
-
+```text
 Line-Follower-Bot/
-
 │
-
 ├── code/
-
+│   └── line_follower.ino
+│
 ├── circuit/
-
+│   └── line_follower_circuit.png
+│
 ├── images/
-
+│   ├── top_view.png
+│   ├── front_view.png
+│   └── sensor_view.png
+│
 └── README.md
-
 ```
 
+---
 
+## 🚀 Getting Started
 
-\---
+1. Install Arduino IDE.
+2. Install the ESP32 Board Package.
+3. Open the source code.
+4. Select the correct ESP32 board and COM port.
+5. Upload the program.
+6. Place the robot on a black line.
+7. Power on the robot and observe autonomous line following.
 
+---
 
+## 📚 Learning Outcomes
 
-\## ▶️ Getting Started
+- ESP32 Programming
+- GPIO Interfacing
+- IR Sensor Integration
+- Motor Driver Control
+- Autonomous Robot Navigation
+- Embedded Systems Development
 
+---
 
+## 🔮 Future Improvements
 
-1\. Install Arduino IDE.
+- PID Line Following
+- Maze Solving Algorithm
+- Automatic Sensor Calibration
+- OLED Status Display
+- Wireless Configuration
 
-2\. Install ESP32 Board Package.
+---
 
-3\. Open the project.
+## 👨‍💻 Author
 
-4\. Select the correct COM Port.
+**Kavinesh M**
 
-5\. Upload the code.
+B.E. Computer Science and Engineering
 
-6\. Power the robot.
-
-7\. Place it on a black line.
-
-
-
-\---
-
-
-
-\## 📚 Technologies
-
-
-
-\- ESP32
-
-\- Arduino IDE
-
-\- C++
-
-\- Cirkit Designer
-
-
-
-\---
-
-
-
-\## 🔮 Future Improvements
-
-
-
-\- PID Control
-
-\- Maze Solving
-
-\- Bluetooth Configuration
-
-\- OLED Display
-
-\- Automatic Calibration
-
+Sri Eshwar College of Engineering
